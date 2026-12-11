@@ -1,0 +1,637 @@
+/* ============================================================
+   Comunidad Paz - Ofrendas
+   Estilo acorde al logo (blanco y negro) con acentos dorados
+   ============================================================ */
+
+:root {
+    --ink: #101010;
+    --ink-soft: #333333;
+    --muted: #6b6b6b;
+    --paper: #faf8f4;
+    --card: #ffffff;
+    --gold: #b8963e;
+    --gold-light: #d8b968;
+    --gold-dark: #8f7128;
+    --border: #e8e2d6;
+    --shadow: 0 18px 45px rgba(16, 16, 16, 0.10);
+    --shadow-soft: 0 8px 24px rgba(16, 16, 16, 0.08);
+    --radius: 18px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    background-color: var(--paper);
+    background-image: linear-gradient(rgba(250, 248, 244, 0.93), rgba(250, 248, 244, 0.97)),
+        url("../assets/img1.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* ---------- Header ---------- */
+header {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.logo-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+header .logo {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(16, 16, 16, 0.15));
+    flex-shrink: 0;
+}
+
+.brand-name {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.back-link {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    color: var(--muted);
+    padding: 9px 18px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.6);
+    transition: all 0.25s ease;
+}
+
+.back-link:hover {
+    color: var(--ink);
+    border-color: var(--gold);
+    background: #fff;
+}
+
+/* ---------- Hero ---------- */
+#offering-hero {
+    text-align: center;
+    padding: 90px 0 60px;
+}
+
+.eyebrow {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 16px;
+}
+
+#offering-hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+}
+
+#offering-hero h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 2px;
+    margin: 26px auto 0;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.hero-subtitle {
+    max-width: 620px;
+    margin: 24px auto 0;
+    font-size: 1.05rem;
+    font-weight: 300;
+    color: var(--muted);
+}
+
+/* ---------- Secciones ---------- */
+section {
+    padding: 50px 0;
+}
+
+section h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2rem, 4vw, 2.9rem);
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 18px;
+    line-height: 1.1;
+}
+
+#impact {
+    text-align: center;
+}
+
+#impact .eyebrow {
+    margin-bottom: 8px;
+}
+
+/* ---------- Tarjeta de ofrenda ---------- */
+#give {
+    padding-top: 20px;
+}
+
+.give-card {
+    max-width: 660px;
+    margin: 0 auto;
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 48px 44px 40px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+}
+
+.give-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold-light), var(--gold-dark));
+}
+
+.card-icon {
+    width: 74px;
+    height: 74px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--gold);
+    background: radial-gradient(circle at 30% 30%, #fdf6e6, #f6efdd);
+    border: 1px solid rgba(184, 150, 62, 0.3);
+}
+
+.card-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.card-text {
+    max-width: 470px;
+    margin: 0 auto 32px;
+    font-size: 0.98rem;
+    color: var(--muted);
+}
+
+.bank-details {
+    text-align: left;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    background: linear-gradient(180deg, #fdfcf9, #faf8f4);
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 15px 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.detail-value {
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: var(--ink);
+    text-align: right;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.iban-row {
+    background: rgba(184, 150, 62, 0.07);
+}
+
+.detail-value.iban {
+    font-family: "SF Mono", "Cascadia Code", Consolas, monospace;
+    font-size: 1.02rem;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+}
+
+/* ---------- Botón copiar ---------- */
+.copy-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 34px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 10px 22px rgba(143, 113, 40, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+
+.copy-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+.copy-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(143, 113, 40, 0.36);
+}
+
+.copy-btn:active {
+    transform: translateY(0);
+}
+
+.copy-btn.copied {
+    background: linear-gradient(135deg, #2e7d32, #1b5e20);
+    box-shadow: 0 10px 22px rgba(27, 94, 32, 0.28);
+}
+
+.card-note {
+    margin-top: 24px;
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+/* ---------- Galería ---------- */
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 38px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    background: var(--ink);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: clamp(260px, 32vw, 360px);
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+@media (hover: hover) {
+    .gallery-item:hover img {
+        transform: scale(1.06);
+    }
+}
+
+.gallery-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 26px 22px 20px;
+    text-align: left;
+    color: #fff;
+    background: linear-gradient(to top, rgba(16, 16, 16, 0.88), rgba(16, 16, 16, 0.0));
+}
+
+.gallery-caption h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.gallery-caption p {
+    font-size: 0.86rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+/* ---------- Versículo ---------- */
+#verse {
+    padding: 40px 0 70px;
+}
+
+#verse blockquote {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 48px 40px;
+    background: var(--ink);
+    border-radius: var(--radius);
+    color: #f5f2ea;
+    position: relative;
+    box-shadow: var(--shadow);
+}
+
+#verse blockquote::before {
+    content: "\201C";
+    font-family: "Cormorant Garamond", serif;
+    position: absolute;
+    top: 4px;
+    left: 28px;
+    font-size: 5rem;
+    color: rgba(216, 185, 104, 0.5);
+    line-height: 1;
+}
+
+#verse blockquote p {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(1.35rem, 3vw, 1.85rem);
+    font-style: italic;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #f5f2ea;
+}
+
+#verse blockquote cite {
+    display: block;
+    margin-top: 18px;
+    font-size: 0.8rem;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background: var(--ink);
+    color: rgba(245, 242, 234, 0.7);
+    text-align: center;
+    padding: 26px 0;
+    font-size: 0.85rem;
+    border-top: 3px solid var(--gold);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+    #offering-hero {
+        padding: 72px 0 48px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    header .container {
+        padding: 10px 0;
+    }
+
+    #offering-hero {
+        padding: 56px 0 36px;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .give-card {
+        padding: 38px 26px 32px;
+    }
+
+    #verse {
+        padding: 30px 0 56px;
+    }
+
+    #verse blockquote {
+        padding: 40px 28px;
+    }
+
+    #verse blockquote::before {
+        left: 16px;
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        width: 92%;
+    }
+
+    .logo-brand {
+        gap: 10px;
+    }
+
+    header .logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .brand-name {
+        font-size: 1.05rem;
+    }
+
+    .back-link {
+        padding: 7px 13px;
+        font-size: 0.78rem;
+    }
+
+    #offering-hero {
+        padding: 46px 0 30px;
+    }
+
+    #offering-hero h1 {
+        font-size: clamp(2.6rem, 16vw, 3.6rem);
+    }
+
+    .hero-subtitle {
+        font-size: 0.98rem;
+    }
+
+    section {
+        padding: 34px 0;
+    }
+
+    section h2 {
+        font-size: clamp(1.8rem, 7vw, 2.3rem);
+    }
+
+    .give-card {
+        padding: 34px 20px 30px;
+        border-radius: 16px;
+    }
+
+    .card-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 16px;
+    }
+
+    .card-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .card-text {
+        font-size: 0.94rem;
+        margin-bottom: 24px;
+    }
+
+    .bank-details {
+        margin-bottom: 24px;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: 13px 18px;
+    }
+
+    .detail-label {
+        white-space: normal;
+    }
+
+    .detail-value,
+    .detail-value.iban {
+        text-align: left;
+    }
+
+    .detail-value.iban {
+        font-size: 0.95rem;
+        letter-spacing: 0.02em;
+    }
+
+    .copy-btn {
+        width: 100%;
+        padding: 14px 20px;
+    }
+
+    .card-note {
+        font-size: 0.78rem;
+    }
+
+    .image-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 28px;
+    }
+
+    .gallery-item img {
+        height: clamp(240px, 70vw, 320px);
+    }
+
+    .gallery-caption {
+        padding: 22px 18px 16px;
+    }
+
+    #verse blockquote {
+        padding: 36px 22px;
+        border-radius: 16px;
+    }
+
+    #verse blockquote::before {
+        left: 12px;
+        top: 0;
+        font-size: 3.5rem;
+    }
+
+    #verse blockquote p {
+        font-size: clamp(1.2rem, 5.5vw, 1.5rem);
+    }
+}
+
+@media (max-width: 380px) {
+    .brand-name {
+        display: none;
+    }
+
+    .detail-value.iban {
+        font-size: 0.86rem;
+    }
+
+    .copy-btn {
+        font-size: 0.9rem;
+    }
+
+    .give-card {
+        padding: 30px 16px 26px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}

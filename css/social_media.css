@@ -54,10 +54,11 @@ header .container {
 }
 
 header .logo {
-    max-width: 80px;
-    border-radius: 50%;
-    /* Slightly smaller logo in header */
-    height: auto;
+    width: 84px;
+    height: 84px;
+    max-width: 84px;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
     margin-bottom: 0;
     /* Remove bottom margin */
 }
@@ -215,8 +216,9 @@ footer {
 
 @media (max-width: 480px) {
     header .logo {
-        max-width: 80px;
-        border-radius: 50%;
+        width: 64px;
+        height: 64px;
+        max-width: 64px;
     }
 
     h1 {
